@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#132238" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TOGETHER" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon-192.svg" type="image/svg+xml" />
+    <title>TOGETHER | Listen Together. Instantly.</title>
+  </head>
+  <body>
+    <div id="root">
+      <div id="loading-fallback" style="padding:20px;text-align:center;font-family:system-ui;color:#666;">
+        Loading TOGETHER...
+        <script>
+          setTimeout(() => {
+            const root = document.getElementById('root');
+            if (root && root.children.length === 1 && root.querySelector('#loading-fallback')) {
+              document.getElementById('loading-fallback').innerHTML = 
+                '<div style="color:red;padding:20px;">React failed to load. Check console (F12) for errors.</div>' +
+                '<button onclick="location.reload()">Reload</button>';
+            }
+          }, 5000);
+        </script>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+  </html>
